@@ -48,9 +48,7 @@ jupyter notebook market_maker_simulation.ipynb
 ```
 
 **Or open directly in Google Colab:**
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KhaiTranKUL/market-maker-simulation/blob/main/market_maker_simulation.ipynb)
-
+https://colab.research.google.com/drive/1EzNTre50n0M4QdIqWWet8zNhSHIaPSVy?usp=sharing
 ## Possible extensions
 
 - Add adverse selection modeling (informed vs. uninformed order flow)
